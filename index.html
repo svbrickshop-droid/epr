@@ -92,6 +92,11 @@ h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(30px, 
 .noneu a { color: var(--ink); }
 .noneu b { display: block; font-size: 15px; margin-bottom: 4px; }
 .note { font-size: 14px; color: var(--muted); margin: 0; max-width: 80ch; }
+.update { border-left: 6px solid var(--accent); background: var(--paper); padding: 12px 16px; margin: 0; max-width: 80ch; font-size: 14px; }
+.update .update-title { font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+.update p { margin: 0 0 8px; }
+.update p:last-child { margin-bottom: 0; }
+.update a { color: var(--ink); }
 
 /* Legend + filters */
 .legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -184,6 +189,7 @@ td .pill { margin-bottom: 4px; }
       <h1>EU Packaging EPR Map</h1>
       <p class="lede">What a small online seller from another EU country runs into when shipping parcels to consumers in each member state: the packaging scheme, whether there is a minimum quantity, and what it costs to stay compliant.</p>
       <p class="byline">Made by <a href="https://www.youtube.com/@svbrickshop" target="_blank" rel="noopener" onclick="try{window.goatcounter&&window.goatcounter.count({path:'click-youtube',title:'YouTube link',event:true})}catch(e){}">SV Brick Shop</a>, a small Belgian LEGO parts seller who stopped shipping to 25 EU countries because of these rules. The full story is on <a href="https://www.youtube.com/@svbrickshop" target="_blank" rel="noopener" onclick="try{window.goatcounter&&window.goatcounter.count({path:'click-youtube',title:'YouTube link',event:true})}catch(e){}">YouTube</a>.</p>
+      <p class="byline">Recommended by the <a href="https://www.kalajoki.fi/fi/ajankohtaista/euroopan-unioni-keventamassa-pienten-verkkokauppojen-ppwr-velvoitteita" target="_blank" rel="noopener">City of Kalajoki (Finland)</a> to its local entrepreneurs.</p>
     </div>
     <div class="label-side">
       <div class="stamp">Last checked<b>25 Nov 2026</b>27 member states</div>
@@ -193,7 +199,13 @@ td .pill { margin-bottom: 4px; }
 
   <p class="note">Since 12 August 2026 the PPWR applies in every EU country, and it has no EU-wide minimum quantity for registering. Countries are still adapting their national rules, so much of this is moving. This page is information, not legal advice: confirm the details with the scheme before you ship.</p>
 
-  <p class="noneu"><b>Selling from outside the EU (Switzerland, Norway, the UK...)?</b>This map is written for sellers based in another EU country, but the country details apply to you too. One difference: sellers from outside the EU must always appoint an authorised representative in every EU country they ship to. The relief now being negotiated in Brussels only covers sellers established in the EU, so it will not change this for you. For comparison: the UK has its own packaging EPR, but it only applies to UK-based businesses with more than &pound;1 million turnover and more than 25 tonnes of packaging a year. Smaller sellers have no obligations there (<a href="https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2" target="_blank" rel="noopener">gov.uk</a>).</p>
+  <div class="update" role="note" aria-label="Latest EU update">
+    <p class="update-title">Update 17 Dec 2026</p>
+    <p><b>Authorised representative: voted, not in force yet.</b> On 15 December the European Parliament voted (570 for, 8 against) to suspend the representative rule for sellers based in the EU who send less than 1 tonne of packaging a year to a country. Member states may also exempt micro-enterprises above that tonne. It runs until 1 January 2032. The Council still has to sign off and it must be published in the Official Journal; it applies 3 days after publication. Registration, reporting and fees in each country stay. The country details below still show the current rules (<a href="https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334" target="_blank" rel="noopener">European Parliament</a>).</p>
+    <p><b>Circular Economy Act: proposed, not law.</b> On 15 December the European Commission proposed one EU rulebook for producer responsibility, packaging included. It would drop the representative for EU sellers altogether, make member states exempt producers of "very small quantities", and give "small quantities" a lighter regime: free registration, one report a year and a flat fee. The thresholds are not in the proposal; the Commission would set them later. It also plans one single entry point for registration and reporting, 2 years after the law starts, and online marketplaces would have to check a seller's registration. Parliament and Council still have to agree on it (<a href="https://environment.ec.europa.eu/publications/circular-economy-act_en" target="_blank" rel="noopener">European Commission</a>).</p>
+  </div>
+
+  <p class="noneu"><b>Selling from outside the EU (Switzerland, Norway, the UK...)?</b>This map is written for sellers based in another EU country, but the country details apply to you too. One difference: sellers from outside the EU must always appoint an authorised representative in every EU country they ship to. The relief voted on 15 December 2026 only covers sellers established in the EU, so it will not change this for you. The proposed Circular Economy Act would have you appoint "a single authorised representative in the Union", but that is still a proposal and the details are not final. For comparison: the UK has its own packaging EPR, but it only applies to UK-based businesses with more than &pound;1 million turnover and more than 25 tonnes of packaging a year. Smaller sellers have no obligations there (<a href="https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2" target="_blank" rel="noopener">gov.uk</a>).</p>
 
   <div class="legend" role="group" aria-label="Filter by small-seller threshold">
     <span class="legend-title">Small-seller threshold</span>
